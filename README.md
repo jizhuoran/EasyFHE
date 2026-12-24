@@ -252,7 +252,7 @@ Contributors are listed alphabetically by last name.
 - Zhuoran Ji
 - Yutong Tan
 - Shuoyu Wang
-- Haopeng Yang
+- Haoping Yang
 - Kanyu Ye
 - Wenhao Yin
 - Honghui You
