@@ -244,6 +244,20 @@ EasyFHE is moving toward a more configurable and model-aware FHE runtime. Planne
 
 ## Contributors
 
+Contributors
+Contributors are listed alphabetically by last name.
+- Fanzhen Bu
+- Yusi Chen
+- Yuhang Fan
+- Zhuoran Ji
+- Yutong Tan
+- Shuoyu Wang
+- Haopeng Yang
+- Kanyu Ye
+- Wenhao Yin
+- Honghui You
+- Zhiyuan Zhang
+  
 EasyFHE is an open research codebase for the FHE and systems community. We welcome contributions of all kinds, including bug reports, documentation improvements, benchmarks, CUDA kernel optimizations, new CKKS operators, and bootstrapping experiments. If you are building on EasyFHE or have ideas for improving it, please open an issue, start a discussion, or submit a pull request.
 
 ## License
